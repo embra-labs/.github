@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://embra.cloud/">Website</a> &nbsp;·&nbsp;
+  <a href="https://docs.embra.cloud/">Docs</a> &nbsp;·&nbsp;
   <a href="https://embra.cloud/engineering/">Engineering</a> &nbsp;·&nbsp;
   <a href="https://github.com/embra-labs/.github/blob/main/docs/start-here.md">Start here (Tiếng Việt)</a> &nbsp;·&nbsp;
   <a href="https://embra.cloud/bang-gia/">Pricing</a> &nbsp;·&nbsp;
@@ -50,5 +51,6 @@ Try the [runnable backfill demo](https://github.com/embra-labs/backfill-demo): o
 | [backfill-demo](https://github.com/embra-labs/backfill-demo) | Runnable PostgreSQL crash/resume example with CI and negative controls. |
 | [cli](https://github.com/embra-labs/cli) | Home of the Embra command-line client. No public release yet. |
 | [embra-cloud](https://github.com/embra-labs/embra-cloud) | Source for the Embra website. |
+| [embra-docs](https://github.com/embra-labs/embra-docs) | Source for [docs.embra.cloud](https://docs.embra.cloud/). |
 
 Building an app with Postgres? [See pricing →](https://embra.cloud/bang-gia/)
