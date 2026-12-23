@@ -26,6 +26,6 @@ Thư đầu tiên chỉ cần mô tả ngắn, thành phần bị ảnh hưởng
 
 ## Phạm vi hỗ trợ hiện tại
 
-Embra đang ở beta trả phí từ 25/10/2026, onboarding trực tiếp từng khách. Trong beta, người trả lời là người xây Embra; Embra cố gắng phản hồi trong ngày làm việc. Đây chưa phải hỗ trợ 24/7 và chưa có cam kết SLA.
+Embra đang ở beta trả phí từ 25/10/2026, bạn tự đăng ký được trên [console](https://console.embra.cloud/). Người trả lời là người làm Embra, cố gắng phản hồi trong ngày làm việc, chưa có hỗ trợ 24/7. App và database production có [cam kết uptime 99,9% mỗi tháng](https://embra.cloud/terms/#uptime).
 
 [Xem trạng thái và bước tiếp theo →](https://github.com/embra-labs/.github/blob/main/docs/start-here.md)
