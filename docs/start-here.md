@@ -47,7 +47,7 @@ Chưa có: queue, auth, email, realtime.
 
 **Phục hồi:** rollback code và restore database là hai việc khác nhau. Restore về mốc cũ có thể bỏ các lần ghi sau mốc đó.
 
-**Dữ liệu ứng dụng:** Owner hoặc Admin tự xuất app và dữ liệu trên dashboard (Cài đặt → Export). Embra đọc log, metrics hay database của bạn bằng token vận hành thì có ghi lại kèm lý do; lệnh quản trị và lần vào thẳng máy chủ lúc xử lý sự cố thì không ([Quyền riêng tư](https://embra.cloud/privacy/#truy-cap-van-hanh)). Bạn chịu trách nhiệm code và logic ứng dụng.
+**Dữ liệu ứng dụng:** Owner hoặc Admin tự xuất app và dữ liệu trên dashboard (Cài đặt → Export). Embra đọc log, metrics hay database của bạn bằng token vận hành thì có ghi lại kèm lý do; lần vào thẳng máy chủ lúc xử lý sự cố thì không ([Quyền riêng tư](https://embra.cloud/privacy/#truy-cap-van-hanh)). Bạn chịu trách nhiệm code và logic ứng dụng.
 
 **Dữ liệu đăng ký:** xem [thông báo xử lý dữ liệu](https://embra.cloud/chinh-sach-du-lieu.html). Không gửi mật khẩu, token hoặc dữ liệu khách hàng qua form hay GitHub Issues.
 
